@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sarojini Dental Clinic, A.N. College Patna — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Sarojini Dental Clinic opposite A.N. College, Patna. Implant and aesthetic dentistry.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a2540;--ink2:#33506e;--muted:#64798f;--blue:#0b5cad;--cyan:#0ea5b7;--sky:#eef5fb;--mint:#e7f6f4;--line:#dbe7f2;--amber:#f2a93b}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#bcd6ee;text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.04em;padding:10px 16px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.logo{display:flex;gap:12px;align-items:center;font-family:'Sora';font-weight:700;font-size:1.22rem}
+.logo small{display:block;font-family:'Inter';font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(140deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;box-shadow:0 10px 22px -10px rgba(11,92,173,.7)}
+.links{display:flex;gap:28px;font-weight:600;font-size:.94rem;color:var(--ink2)}.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--blue);color:#fff;font-weight:700;padding:14px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;font-size:.95rem;transition:.25s;box-shadow:0 14px 28px -14px rgba(11,92,173,.8)}
+.btn:hover{background:#084a8c;transform:translateY(-2px)}.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.wa{background:#1faa55;box-shadow:0 14px 28px -14px rgba(31,170,85,.8)}.btn.wa:hover{background:#178a44}.btn.small{padding:11px 22px;font-size:.88rem}
+.hero{position:relative;overflow:hidden;background:radial-gradient(720px 460px at 90% -10%,rgba(14,165,183,.18),transparent 60%),radial-gradient(560px 420px at -10% 110%,rgba(11,92,173,.12),transparent 60%),linear-gradient(180deg,var(--sky),#fff)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(11,92,173,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(11,92,173,.06) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(640px 420px at 92% 0,#000,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center;padding:82px 0 78px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);color:var(--blue);font-weight:700;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#1faa55;box-shadow:0 0 0 4px rgba(31,170,85,.18)}
+h1{font-family:'Sora';font-weight:800;font-size:clamp(2.6rem,5.4vw,4.1rem);line-height:1.06;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--cyan)} .lead{font-size:1.12rem;color:var(--ink2);max-width:34rem;margin:20px 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}.note{font-size:.86rem;color:var(--muted);margin-top:16px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:28px;padding:36px 34px;box-shadow:0 30px 64px -32px rgba(10,37,64,.35)}
+.panel h3{font-family:'Sora';font-size:1.3rem;margin-bottom:6px}.panel p{color:var(--muted);font-size:.96rem}
+.stars{color:var(--amber);letter-spacing:3px;font-size:1.05rem;margin:14px 0 4px}
+.panel ul{list-style:none;margin-top:16px}.panel li{padding:11px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-weight:600;font-size:.96rem}
+.panel li span{color:var(--cyan);font-weight:700}
+section{padding:84px 0}.kicker{color:var(--cyan);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:.72rem}
+h2{font-family:'Sora';font-weight:700;font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.015em;line-height:1.12;margin:10px 0 14px}
+.sub{color:var(--muted);max-width:38rem;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 28px;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 26px 50px -26px rgba(10,37,64,.3);border-color:#bcd6ee}
+.icon{width:54px;height:54px;border-radius:16px;background:var(--mint);display:grid;place-items:center;color:var(--blue);margin-bottom:18px}
+.card h3{font-family:'Sora';font-size:1.18rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.96rem}
+.alt{background:linear-gradient(180deg,#fff,var(--sky))}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.review{background:#fff;border:1px dashed #b9d2e8;border-radius:22px;padding:30px 28px}
+.review .stars{margin:0 0 10px}.review p{color:var(--muted);font-style:italic}.review b{display:block;margin-top:16px;font-style:normal;color:var(--ink)}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.price{background:#fff;border:1px solid var(--line);border-radius:24px;padding:34px 30px;position:relative}
+.price.hot{background:linear-gradient(160deg,var(--blue),#073a6e);color:#fff;border:0;box-shadow:0 30px 60px -28px rgba(11,92,173,.75)}
+.tag{position:absolute;top:-13px;left:28px;background:var(--amber);color:#3a2603;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 13px;border-radius:999px}
+.price h3{font-family:'Sora';font-size:1.18rem}.amt{font-size:2rem;font-weight:800;margin:12px 0 4px}.amt small{font-size:.85rem;font-weight:500;opacity:.75}
+.price ul{list-style:none;margin:18px 0 24px}.price li{padding:8px 0;border-top:1px solid var(--line)}.price.hot li{border-color:rgba(255,255,255,.22)}
+.sample{font-size:.82rem;color:var(--muted);margin-top:18px;font-style:italic}
+.book{background:radial-gradient(620px 380px at 100% 0,rgba(14,165,183,.4),transparent 60%),linear-gradient(150deg,#0a3a68,var(--ink));color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.book p{color:#bcd6ee}.steps{display:grid;gap:14px}
+.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px 20px;display:flex;gap:16px}
+.step b{width:34px;height:34px;flex:none;border-radius:50%;background:var(--cyan);display:grid;place-items:center}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.map{min-height:300px;border-radius:24px;background:linear-gradient(150deg,#d7ecf5,var(--sky));border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:34px;color:var(--ink)}
+footer{background:var(--ink);color:#bcd6ee;padding:52px 0 34px}footer .cols{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer h4{font-family:'Sora';color:#fff;font-size:1.25rem;margin-bottom:8px}
+.foot-note{border-top:1px solid rgba(255,255,255,.16);margin-top:34px;padding-top:20px;font-size:.86rem;text-align:center}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);background:var(--ink);color:#fff;padding:14px 24px;border-radius:999px;font-weight:600;transition:.35s;z-index:50;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){.hero-grid,.book,.visit{grid-template-columns:1fr}.grid,.prices,.reviews{grid-template-columns:1fr}.links{display:none}.book{padding:38px 26px}section{padding:60px 0}}
+</style></head><body>
+<div class="topbar">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav"><a class="logo" href="#"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4c-2.5 0-4 1.8-4 4.2 0 3.4 1.6 5 2.2 8 .4 2 .8 4.8 2.3 4.8 1.7 0 1.2-4.6 4.5-4.6s2.8 4.6 4.5 4.6c1.5 0 1.9-2.8 2.3-4.8.6-3 2.2-4.6 2.2-8C21 5.8 19.5 4 17 4c-2 0-3 1-5 1S9 4 7 4Z"/></svg></span><span>Sarojini Dental Clinic<small>Implant &amp; Aesthetic Dentistry</small></span></a>
+<div class="links"><a href="#services">Treatments</a><a href="#reviews">Reviews</a><a href="#prices">Sample Prices</a><a href="#visit">Visit</a></div>
+<button class="btn small wa" onclick="concept()">Book on WhatsApp</button></div></nav>
+
+<header class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow"><i></i> Opposite A.N. College · Patna</span>
+<h1>A smile you're <em>proud</em> to show.</h1>
+<p class="lead">Implant and aesthetic dentistry opposite A.N. College — a clinic patients find through reviews, and recommend the same way.</p>
+<div class="cta"><button class="btn wa" onclick="concept()">Book on WhatsApp</button><a class="btn ghost" href="#prices">See sample prices</a></div>
+<p class="note">Concept only — the WhatsApp button would connect to the clinic's real number on the live site.</p></div>
+<div class="panel"><h3>Found through reviews</h3><p>Most new patients arrive after reading what previous patients wrote. The live site puts those reviews front and centre.</p>
+<div class="stars">★★★★★</div><p style="font-size:.86rem">Real Google reviews would appear here — none are invented in this mockup.</p>
+<ul><li>Dental implants <span>Sample</span></li><li>Aesthetic dentistry <span>Sample</span></li><li>Smile design consult <span>Sample</span></li></ul></div>
+</div></header>
+
+<section id="services"><div class="wrap"><span class="kicker">Treatments</span><h2>Implants to smile design</h2>
+<p class="sub">Focused, specialist-led care — explained in plain language before any treatment begins.</p>
+<div class="grid">
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6M10 3v4l-1.5 3h7L14 7V3M8.5 10l1 11h5l1-11M9.5 14h5M10 17.5h4"/></svg></div><h3>Dental Implants</h3><p>Permanent, natural-feeling replacements for missing teeth — planned step by step, with costs explained up front.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 16l.9 2.6L22.5 19.5l-2.6.9L19 23l-.9-2.6-2.6-.9 2.6-.9L19 16Z"/></svg></div><h3>Aesthetic Dentistry</h3><p>Veneers, whitening and smile refinement that still looks like you — just your best day, every day.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></div><h3>Consult &amp; Planning</h3><p>A first visit that maps your options, timelines and sample costs before you commit to anything.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6C19 16.4 12 21 12 21Z"/></svg></div><h3>Gentle, Unhurried Care</h3><p>Nervous about the chair? Treatment paced around your comfort, with every step explained first.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Sterile &amp; Safe</h3><p>Strict sterilisation protocols for every instrument, every patient, every time.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Easy Follow-Ups</h3><p>Appointment reminders and after-care guidance over WhatsApp, so healing stays on track.</p></div>
+</div></div></section>
+
+<section class="alt" id="reviews"><div class="wrap"><span class="kicker">Review-Led</span><h2>Patients do the talking</h2>
+<p class="sub">This clinic grows on word of mouth and online reviews. On the live site, real patient reviews would fill these cards — this mockup invents none.</p>
+<div class="reviews">
+<div class="review"><div class="stars">★★★★★</div><p>Real patient review would appear here, pulled from the clinic's Google profile.</p><b>— Placeholder</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>Implant and aesthetic cases especially: before/after stories, with patient permission.</p><b>— Placeholder</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>One tap from a review to a WhatsApp booking — that's how reviews become appointments.</p><b>— Placeholder</b></div>
+</div></div></section>
+
+<section id="prices" style="padding-top:0"><div class="wrap"><span class="kicker">Sample Prices</span><h2>Costs, explained before treatment</h2>
+<p class="sub">Placeholder figures showing how transparent pricing would look on the live site.</p>
+<div class="prices">
+<div class="price"><h3>Consultation</h3><div class="amt">₹500 <small>/ sample</small></div><ul><li>Examination &amp; advice</li><li>Treatment plan outline</li><li>Cost estimate</li></ul><button class="btn ghost" onclick="concept()">Book a consult</button></div>
+<div class="price hot"><span class="tag">Speciality · Sample</span><h3>Dental Implant</h3><div class="amt">₹25,000 <small>/ sample, per tooth</small></div><ul><li>Implant + crown planning</li><li>Staged, guided process</li><li>After-care included</li></ul><button class="btn wa" onclick="concept()">Ask on WhatsApp</button></div>
+<div class="price"><h3>Smile Aesthetics</h3><div class="amt">₹8,000 <small>/ sample, from</small></div><ul><li>Whitening / veneer consult</li><li>Shade &amp; shape planning</li><li>Natural-looking finish</li></ul><button class="btn ghost" onclick="concept()">Ask on WhatsApp</button></div>
+</div><p class="sample">All prices above are sample / placeholder figures for illustration only — actual costs depend on clinical assessment.</p></div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap"><div class="book"><div><span class="kicker" style="color:#7dd8e4">WhatsApp Booking Concept</span>
+<h2 style="color:#fff">Book your visit in one message</h2><p>Pick a treatment, tap once — WhatsApp opens with your request pre-filled. The clinic confirms your slot in reply.</p>
+<p style="margin:22px 0"><button class="btn wa" onclick="concept()">Start WhatsApp booking</button></p>
+<p style="font-size:.86rem">Concept placeholder — no real number is connected in this mockup.</p></div>
+<div class="steps"><div class="step"><b>1</b><div><strong>Tell us the concern</strong><br>Implant, smile design, or just a check-up.</div></div>
+<div class="step"><b>2</b><div><strong>Send the message</strong><br>Pre-filled — no forms, no phone queue.</div></div>
+<div class="step"><b>3</b><div><strong>Get your slot</strong><br>Confirmed time, opposite A.N. College.</div></div></div>
+</div></div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit"><div><span class="kicker">Visit Us</span><h2>Opposite A.N. College, Patna</h2>
+<p class="sub">Easy to find, easy to reach — right across from A.N. College.</p>
+<p style="margin-top:22px"><button class="btn" onclick="concept()">Get directions (concept)</button></p>
+<p class="sample">Clinic hours would be confirmed by the clinic on the live site.</p></div>
+<div class="map"><div><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0b5cad" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+<h3 style="font-family:'Sora';font-size:1.3rem;margin:10px 0 4px">Sarojini Dental Clinic</h3><p>Opposite A.N. College,<br>Patna, Bihar</p><p class="sample">Map embed placeholder</p></div></div></div></section>
+
+<footer><div class="wrap"><div class="cols"><div><h4>Sarojini Dental Clinic</h4><p>Opposite A.N. College, Patna</p></div>
+<div><p>Implants · Aesthetic dentistry · Smile design</p><p style="margin-top:8px">Website concept by Pushkar Mishra</p></div></div>
+<div class="foot-note">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div></div></footer>
+<div class="toast" id="toast">Concept only — on the live site this opens WhatsApp to the clinic.</div>
+<script>let t;function concept(){const e=document.getElementById('toast');e.classList.add('show');clearTimeout(t);t=setTimeout(()=>e.classList.remove('show'),3400)}</script>
+</body></html>
